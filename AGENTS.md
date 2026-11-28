@@ -17,7 +17,8 @@ features; this folder is where they land.
 
 - The catalog is one HTTP server: a JSON API under `/api` and the page a
   visitor sees at `/`.
-- It listens on port 4010, or on `$PORT` when that is set.
+- It listens on the port `$PORT` names. That is 4010; if 4010 is taken on
+  your machine, write another on the `port:` line below.
 - Every refusal is JSON with the reason in words: `{"error": "..."}`.
 - Specify first, with the framework you picked, in the folders it uses.
   Then build from the specification, and keep the specification true.
@@ -25,10 +26,11 @@ features; this folder is where they land.
 
 ## Commands
 
-Replace these three lines with the commands of your stack. The session
-reads them: it starts the catalog with `run:` when nothing answers on the
-port, and measures the tests with the other two.
+Fill these in with the commands of your stack. The session reads them:
+it starts the catalog with `run:` (and `PORT` set) when nothing answers on
+the port, and measures the tests with the other two.
 
 run:
 test:
 coverage:
+port: 4010
