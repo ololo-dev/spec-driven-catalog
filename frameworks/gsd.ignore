@@ -1,0 +1,10 @@
+# GSD's tooling: unpacked by pick.sh, not part of your work.
+# What it writes under .planning/ is committed.
+/.claude/gsd-core/
+/.claude/agents/gsd-*
+/.claude/commands/gsd-*
+/.claude/hooks/
+/.claude/scripts/
+/.claude/.gsd-*
+/.claude/gsd-*
+/.claude/settings.local.json

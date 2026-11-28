@@ -1,0 +1,5 @@
+# OpenSpec's tooling: unpacked by pick.sh, not part of your work.
+# Everything under openspec/ is committed.
+/.claude/skills/openspec*/
+/.agents/skills/openspec*/
+/.agents/skills/.openspec-target

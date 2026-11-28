@@ -1,0 +1,10 @@
+# What a build leaves behind, whatever the stack.
+node_modules/
+dist/
+build/
+target/
+coverage/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,5 @@
+# Spec Kit's tooling: unpacked by pick.sh, not part of your work.
+# Your specifications (specs/) and .specify/memory/ are committed.
+/.specify/*
+!/.specify/memory/
+/.claude/skills/speckit-*/

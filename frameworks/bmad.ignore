@@ -1,0 +1,4 @@
+# BMAD's tooling: unpacked by pick.sh, not part of your work.
+# What it writes under _bmad-output/ is committed.
+/_bmad/
+/.claude/skills/bmad-*/
