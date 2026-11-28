@@ -1,7 +1,7 @@
 # Catalog of goods - a spec-driven starter
 
 The starting point of the ololo project "Spec-driven catalog": a shop's
-catalog built in up to five features, each specified before it is built.
+catalog built in up to seven features, each specified before it is built.
 There is no application code here - the stack is the player's choice - only
 the goods, the ground rules (AGENTS.md) and four spec-driven development
 frameworks ready to unpack for Claude Code.
