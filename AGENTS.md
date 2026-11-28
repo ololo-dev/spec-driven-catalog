@@ -24,6 +24,17 @@ features; this folder is where they land.
   Then build from the specification, and keep the specification true.
 - Do not run git: the session commits this folder for you.
 
+## Spec-driven development
+
+Which framework this project is specified with, for whoever opens the
+folder next. `pick.sh` fills in the first two lines; the third is yours:
+one line on the path a feature takes from a request to code - which
+commands in which order, and which document has the last word.
+
+sdd:
+specs:
+sdd-flow:
+
 ## Commands
 
 Fill these in with the commands of your stack. The session reads them:

@@ -20,6 +20,14 @@ fi
 tar -xzf "frameworks/$name.tar.gz"
 printf '\n' >> .gitignore
 cat "frameworks/$name.ignore" >> .gitignore
-printf '\nsdd: %s\n' "$name" >> AGENTS.md
+case "$name" in
+  speckit) specs=specs/ ;;
+  openspec) specs=openspec/ ;;
+  bmad) specs=_bmad-output/ ;;
+  gsd) specs=.planning/ ;;
+esac
+sed "s|^sdd: *\$|sdd: $name|; s|^specs: *\$|specs: $specs|" AGENTS.md > AGENTS.md.picked
+mv AGENTS.md.picked AGENTS.md
+echo "AGENTS.md now says 'sdd: $name' and 'specs: $specs'. Write its 'sdd-flow:' line once you know how you will work."
 echo "$name is unpacked. If Claude Code does not list its skills yet, restart it in this folder."
 sed -n "/^## $name\$/,/^## /p" frameworks/README.md | grep -v "^## "
